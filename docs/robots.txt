@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eero-account.readthedocs.io/en/latest/
