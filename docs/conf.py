@@ -21,7 +21,7 @@ html_favicon = '_static/favicon.png'
 
 # Bing search verification
 html_context = {
-    'bing_verification_code': '739245F5D54BCBF40AC056DC0CBF5710'
+    'bing_verification_code': '89E119164B044B0B4EE80A50AB60418E'
 }
 
 # Base URL for sitemap
